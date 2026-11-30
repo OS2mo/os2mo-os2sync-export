@@ -183,7 +183,7 @@ class OS2SyncClient:
         await self.os2sync_post(
             "{BASE}/orgUnit/cleanup",
             json=jsonable_encoder(uuids),
-            params={"dry_run": dry_run},
+            params={"dryrun": dry_run},
         )
 
     async def cleanup_users(self, uuids: set[UUID], dry_run: bool = False):
@@ -192,7 +192,7 @@ class OS2SyncClient:
         await self.os2sync_post(
             "{BASE}/user/cleanup",
             json=jsonable_encoder(uuids),
-            params={"dry_run": dry_run},
+            params={"dryrun": dry_run},
         )
 
 
